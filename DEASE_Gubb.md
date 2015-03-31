@@ -9,3 +9,9 @@ Jeg skal nå dra deg gjennom en "tutorial", som forklarer deg hvordan du gjøre 
 ###Virtualisering
 
 Stikkordet er 'virtualisering'. Dette har etterhvert blir løsning på en rekke utfordringer rundt det å drifte datasystemer. Også Jan-Erik's DataEase applikasjon fra 1993. Jeg vil basere min løsning på [Oracle VM VirtualBox](https://www.virtualbox.org/) , som jeg installerer på en Linux Ubuntu 14.04 box. 
+
+På denne installerer jeg Windows XP ServicePack 3. Den første versjonen av XP og den siste, er to forskjellige ting, derfor; Windows XP ServicePack 3. Intet mindre!
+
+###Få tak i koden
+
+Den neste utfordringen blir å flytte DataEase-programmet til Jan-Erik, over på denne nye virtuelle datamaskinen.

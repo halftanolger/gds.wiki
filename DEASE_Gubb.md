@@ -30,5 +30,9 @@ Pakk ut denne tar-fila på en egnet plass, f.eks:
 
     tar -xvf dease.tar
  
+Du vil nå få opprettet en katalog som heter 'DEASE'. 
 
+Denne katalogen skal nå kopieres over på den virtuelle XP -installasjonen.
+
+Der skal den ligge på C:\DEASE 
 

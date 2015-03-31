@@ -10,7 +10,7 @@ Dette 'ur-Gubberenn-Dataprogrammet' kan følgelig altså forsatt benyttes,
 derfor legger jeg, i samråd med Jan-Erik, binærkodefilene ved her som ei 
 tar-fil. 
 
-DataEase koden kjører fint på en Windows XP -innstallasjon. Windows XP vil være tilgjengelig, i en eller annen form, i mange år fremover. Det er ganske sikkert.
+DOS-programmet DataEase, fungerer bra helt opp til Windows XP.  
 
 Jeg skal nå dra deg gjennom en "tutorial", som forklarer hvordan du fortsatt kan bruke DEASE Gubb -programmet, på en 'moderne' plattform ala Linux, Mac, Windows 7, 8 , 9 , 10 ...  etc etc.
 
@@ -18,11 +18,11 @@ Jeg skal nå dra deg gjennom en "tutorial", som forklarer hvordan du fortsatt ka
 
 ###Virtualisering
 
-Stikkordet er 'virtualisering'. Virtualisering er en fin løsningen på en rekke utfordringer rundt det å drifte datasystemer. Også når det kommer til Jan-Erik's DataEase applikasjon fra 1993. 
+Stikkordet er 'virtualisering'. Virtualisering er en fin løsningen på en rekke utfordringer rundt det å drifte datasystemer. Også når det kommer til Jan-Erik's DOS applikasjon fra 1993. 
 
 Jeg vil basere min løsning på [Oracle VM VirtualBox](https://www.virtualbox.org/), installert på en Linux Ubuntu 14. Både VirtualBox og Linux er 'open source', og helt kurant å laste ned fra nettet. 
 
-På min 'VirtualBox' installerer jeg Windows XP ServicePack 3, som kanskje er litt værre å få tak i, men fortsatt fullt ut mulig for de aller fleste.
+På min 'VirtualBox' installerer jeg Windows XP ServicePack 3, som kanskje er litt værre å få tak i, men fortsatt fullt ut mulig for de fleste (pr. våren 2015).
 
 ###Få tak i koden
 

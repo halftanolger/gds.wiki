@@ -1,6 +1,17 @@
-Det er fullt mulig å fortsatt bruke Jan-Erik's programm fra 1993. 
+En gang for lenge siden ble det laget et annet 'Gubberenn Dataprogram'. Vi 
+snakker om 1993, eller der omkring. Det var Jan-Erik Nordahl som programmerte 
+dette som en DataEase DBase-applikasjon. 
 
-På mange måter mener jeg at man fortsatt bør gjøre det. Det har sin sjarm. 
+DataEase er et såkalt 4. generasjons database-vertøy. Disse verktøyene var 
+ganske populære på slutten av 1980- og starten av 1990-tallet. DataEase er
+dog 'in business' forsatt (hvor fortsatt = våren 2015). Dette kommer 
+antageligvis av at en god del amerikanske varehus og lagersystmer fortsatt 
+benytter applikasjoner basert på denne teknologien. Samt det empiriske faktum
+at denne teknologien faktisk ikke er/var så dum?
+ 
+Dette 'ur-Gubberenn-Dataprogrammet' kan følgelig altså forsatt benyttes, 
+derfor legger jeg, i samråd med Jan-Erik, binærkodefilene ved her som ei 
+tar-fil. 
 
 DataEase koden kjører fint på en Windows XP -innstallasjon. Windows XP vil være tilgjengelig, i en eller annen form, i mange år fremover. Det er ganske sikkert.
 

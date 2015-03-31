@@ -4,6 +4,6 @@ DataEase koden kjører fint på en Windows XP innstallasjon, og XP vil være til
 
 Jeg skal nå dra deg gjennom en "tutorial" på hvordan man kan bruke Jan-Erik sin kode "i all fremtid" :-)
 
-##Virtualisering
+###Virtualisering
 
 Stikkordet er 'virtualisering'. Dette har etterhvert blir løsning på en rekke utfordringer rundt det å drifte datasystemer.

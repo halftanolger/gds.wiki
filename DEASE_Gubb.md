@@ -8,4 +8,4 @@ Jeg skal nå dra deg gjennom en "tutorial", som forklarer deg hvordan du gjøre 
 
 ###Virtualisering
 
-Stikkordet er 'virtualisering'. Dette har etterhvert blir løsning på en rekke utfordringer rundt det å drifte datasystemer. Også Jan-Erik's DataEase applikasjon fra 1993. Jeg vil basere min løsning på Oracle VM VirtualBox, som jeg installerer på en Linux Ubuntu 14.04 box. [Mer info ...](https://www.virtualbox.org/) 
+Stikkordet er 'virtualisering'. Dette har etterhvert blir løsning på en rekke utfordringer rundt det å drifte datasystemer. Også Jan-Erik's DataEase applikasjon fra 1993. Jeg vil basere min løsning på [Oracle VM VirtualBox](https://www.virtualbox.org/) , som jeg installerer på en Linux Ubuntu 14.04 box. 

@@ -4,6 +4,8 @@ GDS er det litt pussige navnet på et enkelt dataprogram som kan benyttes ifm ar
 
 Jan-Erik Nordalh lagde for mange år siden (ca 1993) en versjon av 'Gubberenn-programmet' i DataEase dBase. Dette programmet er siden brukt hvert år (i godt over 20 år, pr 2015) ifm avviklingen av skirennet. Binærkoden til programmet, samt ei lita bruksanvisning på hvordan man kan bruke det, er lagt ved dette prosjektet. (TODO)
 
+**GDSLib**
+
 GDS -prosjektet består primært av et lite C-bibliotek som leverer 'kjernefunksjonalitet' rundt 'Gubberenn-programmet'. Dette er slikt som:
 
 * registrer en deltaker

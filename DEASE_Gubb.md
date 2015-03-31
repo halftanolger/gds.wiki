@@ -15,3 +15,15 @@ På denne installerer jeg Windows XP ServicePack 3. Den første versjonen av XP 
 ###Få tak i koden
 
 Den neste utfordringen blir å flytte DataEase-programmet til Jan-Erik, over på denne nye virtuelle datamaskinen.
+
+Selve koden ligger i ei tar-fil på dette gds-git-hub-prosjektet: GDPLib/dease/dease.tar
+
+Pakk ut denne tar-fila på en egnet plass, f.eks:
+
+`
+mkdir tmp
+cp dease.tar tmp/
+cd tmp
+tar -xvf dease.tar
+ `
+

@@ -15,14 +15,16 @@ GDS -prosjektet består primært av et lite C-bibliotek som leverer 'kjernefunks
 
 Utover C-biblioteket, er det meningen å lage en rekke ulike bruker-grensesnitt-klienter:
 
-* GDSKonsoll - et enkelt brukergrensesnitt i form av en konsollapplikasjon.
-* GDSQtDesktopp - et brukergrensesnitt i form av en god gammeldags desktoppapplikasjon.
-* GDSQtQML - et brukergrensesnitt i form av QML-definisjoner som fungerer bra på en Android tablet/phone.
+* GDSKonsoll - Dette er et enkelt brukergrensesnitt i form av en konsollapplikasjon, og vil ikke tilby funksjonalitet for automatisk par-trekkning, kun utregninger basert på csv-fil-input.
 
- Den enkleste bruker-grensesnitt-klienten, er en ren konsoll applikasjon, også den skrevet i C, kalt GDSKonsoll.
+* GDSQtDesktopp - Dette vil være et standard grafiskt brukergrensesnitt i form av en god gammeldags desktoppapplikasjon, som man normalt bruker på en Windows/Linux/Mac.
+
+* GDSQtQML - Dette vil være et grafiskt brukergrensesnitt i form av QML-definisjoner, som skal fungere bra på Android tablet/smartphones.
 
 
-Med GDSLib følger det med et enkelt kommandolinjeprogram. Dette tar som input ei semiklondelt datafil, og vil utfra denne opprette ei ny semikolondelt datafil som innholder de beregnede verdiene. Om man ønsker kan man også få produsert ei resultatliste som er helt identisk med Jan-Erik's DataEase programm.
+**GDSKonsoll**
+
+GDSKonsoll tar som input ei semiklondelt datafil, og vil utfra denne opprette ei ny semikolondelt datafil som innholder de beregnede verdiene. Om man ønsker kan man også få produsert ei resultatliste som er helt identisk med Jan-Erik's DataEase programm.
 
 `gds.exe -i inputdata.cvs -o outputdata.cvs [-t cvs]`
 

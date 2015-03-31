@@ -20,9 +20,15 @@ Selve koden ligger i ei tar-fil på dette gds-git-hub-prosjektet: GDPLib/dease/d
 
 Pakk ut denne tar-fila på en egnet plass, f.eks:
 
-`    mkdir tmp`
+    `cd GDPLib/dease/`
+
+    `mkdir tmp`
+
     `cp dease.tar tmp/`
+
     `cd tmp`
+
     `tar -xvf dease.tar`
  
+
 

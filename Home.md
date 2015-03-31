@@ -15,6 +15,8 @@ GDS -prosjektet består primært av et lite C-bibliotek som leverer 'kjernefunks
 * beregn tidspoeng basert på avvik mellom anvendt tid og gjennomsnittstid
 * opprette ei resultatliste basert på tidspoeng addert med oppgavepoeng
 
+(GDSLib inneholer også en enkel konsoll-klient som 'kommuniserer' vha csv-filer.)
+
 Utover C-biblioteket, er det meningen å lage en rekke ulike bruker-grensesnitt-klienter:
 
 * GDSKonsoll - Dette er et enkelt brukergrensesnitt i form av en konsollapplikasjon, og vil ikke tilby funksjonalitet for automatisk par-trekkning, kun utregninger basert på csv-fil-input.
